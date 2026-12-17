@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/edtPackage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Package (ej: com.bcp.innovacxion.yapeapp)"
+            android:textColorHint="@color/text_gray"
+            android:textColor="@color/text_white"
+            android:backgroundTint="@color/purple_light" />
+
+        <EditText
+            android:id="@+id/edtNombreApp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre (ej: Yape)"
+            android:textColorHint="@color/text_gray"
+            android:textColor="@color/text_white"
+            android:backgroundTint="@color/purple_light"
+            android:layout_marginTop="10dp" />
+
+        <EditText
+            android:id="@+id/edtPalabras"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Palabras clave (separadas por coma)"
+            android:textColorHint="@color/text_gray"
+            android:textColor="@color/text_white"
+            android:backgroundTint="@color/purple_light"
+            android:layout_marginTop="10dp" />
+    </LinearLayout>
+</ScrollView>

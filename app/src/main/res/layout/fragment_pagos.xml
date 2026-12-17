@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_dark"
+    android:padding="16dp">
+
+    <!-- Título -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pagos Recibidos"
+        android:textColor="@color/text_white"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <!-- Filtros (RadioGroup + RadioButton obligatorios) -->
+    <RadioGroup
+        android:id="@+id/rgFiltroPagos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp">
+
+        <RadioButton
+            android:id="@+id/rbTodos"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Todos"
+            android:textColor="@color/text_white"
+            android:checked="true" />
+
+        <RadioButton
+            android:id="@+id/rbAprobados"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Aprobados"
+            android:textColor="@color/text_white"
+            android:layout_marginStart="12dp" />
+
+        <RadioButton
+            android:id="@+id/rbPendientes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pendientes"
+            android:textColor="@color/text_white"
+            android:layout_marginStart="12dp" />
+    </RadioGroup>
+
+    <!-- Búsqueda -->
+    <EditText
+        android:id="@+id/edtBuscarPago"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Buscar por remitente, código o plataforma..."
+        android:textColorHint="@color/text_gray"
+        android:textColor="@color/text_white"
+        android:background="@drawable/bg_input_rounded"
+        android:padding="12dp"
+        android:layout_marginTop="10dp"
+        android:inputType="text" />
+
+    <!-- Lista -->
+    <ListView
+        android:id="@+id/listPagos"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="12dp"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="10dp" />
+</LinearLayout>

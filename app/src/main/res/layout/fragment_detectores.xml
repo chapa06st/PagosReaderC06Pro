@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_dark"
+    android:padding="16dp">
+
+    <!-- Header con título y botón "+" -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="12dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Detectores"
+            android:textColor="@color/text_white"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <ImageButton
+            android:id="@+id/btnAgregarDetector"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@color/purple_primary"
+            android:src="@android:drawable/ic_input_add"
+            android:tint="@color/text_white"
+            android:contentDescription="Agregar web" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Gestiona tus detectores de pagos"
+        android:textColor="@color/text_gray"
+        android:textSize="13sp"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Búsqueda -->
+    <EditText
+        android:id="@+id/edtBuscarDetector"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Buscar detector..."
+        android:textColorHint="@color/text_gray"
+        android:textColor="@color/text_white"
+        android:background="@drawable/bg_input_rounded"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp"
+        android:inputType="text" />
+
+    <!-- Lista -->
+    <ListView
+        android:id="@+id/listDetectores"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="10dp" />
+
+</LinearLayout>

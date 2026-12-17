@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Pagos Reader C06Pro</string>
+    <string name="slogan">Lector de notificaciones · Tu entretenimiento sin límites</string>
+    <string name="tab_inicio">Inicio</string>
+    <string name="tab_detectores">Detectores</string>
+    <string name="tab_pagos">Pagos</string>
+    <string name="tab_destinos">Destinos</string>
+</resources>
